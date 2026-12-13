@@ -1,19 +1,19 @@
 {
 	"strings": {
 		"DPKibblesHairSwitch_Header": {
-			"Text": "<b>Выберите тип волос:</b>"
+			"Text": "<b>Выберите прическу:</b>"
 		},
 		"DPKibblesHairSwitch_Apply": {
 			"Text": "Применить"
 		},
 		"DPKibblesHairSwitch_Footer": {
-			"Text": "<i><b>Примечание:</b> Для того, чтобы смена прически вступила в силу, необходимо перезагрузить игру из главного меню или перезапустить ее!</i>"
+			"Text": "<i><b>Примечание:</b> чтобы новая прическа появилась, загрузите сохранение из главного меню или перезапустите игру!</i>"
 		},
 		"DPKibblesHairSwitch_HairAnevia": {
 			"Text": "Аневия"
 		},
 		"DPKibblesHairSwitch_HairBobCut": {
-			"Text": "Каре"
+			"Text": "Боб"
 		},
 		"DPKibblesHairSwitch_HairSideKare": {
 			"Text": "Каре набок"
